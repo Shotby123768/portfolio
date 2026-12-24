@@ -24,6 +24,24 @@ export type Project = {
  */
 export const projects: Project[] = [
   {
+    id: "central-emails-cloudflare",
+    title: "Central de E-mails & Farm (Cloudflare)",
+    description:
+      "Sistema serverless de geração e gerenciamento de e-mails em massa publicado 100% na Cloudflare, combinando Email Routing (Catch-All), Cloudflare Workers e Cloudflare KV — sem necessidade de VPS.\n\nConta com arquitetura multi-operador (cadastro, autenticação com tokens assinados via HMAC e isolamento total de dados por usuário + modo Super Admin), criação de endereços personalizados e geração em lote sem colisão com histórico organizado por lotes.\n\nTodos os e-mails recebidos no domínio são processados automaticamente pelo Worker com decodificação MIME e extração automática de códigos de verificação em tempo real, acessíveis pelo feed ao vivo ou por caixa de entrada individual.",
+    technologies: [
+      "Cloudflare Workers",
+      "Cloudflare KV",
+      "Email Routing",
+      "JavaScript",
+      "Serverless",
+      "API REST",
+      "HTML5",
+      "CSS3",
+    ],
+    imageUrl: "/projects/portal-pequi-mail.png",
+    projectUrl: "https://painel.portalpequi.com/",
+  },
+  {
     id: "cpu-temp-linux",
     title: "CPU-TEMP — Adaptador Linux (Rise Mode)",
     description:
