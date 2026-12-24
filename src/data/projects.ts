@@ -23,7 +23,61 @@ export type Project = {
  * faça o deploy. Não há banco de dados nem painel admin.
  */
 export const projects: Project[] = [
-{
+  {
+    id: "cpu-temp-linux",
+    title: "CPU-TEMP — Adaptador Linux (Rise Mode)",
+    description:
+      "Driver não oficial e open-source (MIT) para Linux que habilita o display digital do Rise Mode Air Cooler Temp 6 (USB HID 1A2C:4984), originalmente compatível apenas com Windows.\n\nO protocolo foi descoberto por engenharia reversa e reimplementado em Python puro, sem dependências externas, comunicando-se diretamente com o kernel via /dev/hidraw e lendo sensores nativos (hwmon, RAPL e /proc/stat). Roda em segundo plano como serviço systemd e conta com recuperação automática via reset USB caso o firmware do display trave.\n\nInclui painel gráfico em GTK para acompanhar as leituras e alternar entre °C/°F e W/% em tempo real (via helper com polkit), testes automatizados e site com passo a passo de instalação em um único comando.",
+    technologies: [
+      "Python",
+      "Linux",
+      "USB HID",
+      "GTK",
+      "systemd",
+      "Engenharia Reversa",
+      "Shell Script",
+      "HTML5",
+      "CSS3",
+      "JavaScript",
+    ],
+    imageUrl: "/projects/cpu-temp-linux.png",
+    projectUrl: "https://cputemp-adp.netlify.app/",
+    githubUrl: "https://github.com/Shotby123768/CPU_Temp-rise-mode",
+  },
+  {
+    id: "portfolio-leon-editor",
+    title: "Portfólio — Leon Editor",
+    description:
+      "Site e portfólio profissional desenvolvido sob medida para o editor de vídeo Leandro Fonseca (Leon), pensado para destacar trabalhos em vídeo e facilitar a conversão de orçamentos.\n\nA interface traz identidade cinematográfica em tema escuro, viewfinder de câmera com timecode em tempo real, galeria filtrável com 15 vídeos em 4 categorias (VSL & Anúncios, Reels, Institucional e Cursos) com player modal integrado ao Google Drive, além de seções de serviços, processo criativo e contato direto via WhatsApp e Instagram.\n\nConstruído em HTML5, CSS3 e JavaScript puro — sem dependências pesadas — garantindo carregamento rápido, animações suaves e responsividade completa.",
+    technologies: [
+      "HTML5",
+      "CSS3",
+      "JavaScript",
+      "UI/UX Design",
+      "Google Drive Embed",
+      "Netlify",
+    ],
+    imageUrl: "/projects/leon-editor.png",
+    projectUrl: "https://leoneditor.netlify.app/",
+  },
+  {
+    id: "sistema-agentico-odr",
+    title: "Sistema Agêntico de ODR (Organic Direct Response)",
+    description:
+      "Sistema agêntico de ODR (Organic Direct Response) com base de Inteligência Artificial, desenvolvido em conjunto com Rodrigo Cortes (@orodrigo.cortes).\n\nA operação é centralizada em uma Torre de Controle em tempo real rodando em infraestrutura Linux, orquestrando múltiplas automações autônomas: fábrica automatizada de vídeos (Flow), postador contínuo com controle de fila e trava de IP/Proxy via AdsPower, coletor de métricas e QA automatizado em ambiente headless (Xvfb), planejador diário de produção e offload automático para o Google Drive.\n\nConta ainda com bots no Telegram para alertas e inbox operacional, além de um Watchdog 24/7 capaz de detectar falhas e executar autocorreções automaticamente.",
+    technologies: [
+      "Agentes de IA",
+      "Linux",
+      "AdsPower",
+      "Xvfb",
+      "Telegram Bots",
+      "Automação",
+      "Watchdog 24/7",
+      "Google Drive",
+    ],
+    imageUrl: "/projects/odr-torre-de-controle.png",
+  },
+  {
     id: "sofia-atendimento-odontologico",
     title: "Sofia — Agente de Atendimento (Odontologia)",
     description:
